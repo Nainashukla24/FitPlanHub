@@ -1,14 +1,17 @@
-.env
- 
-
-Node_modules
-
-
-dist
-build
-
-
-*.log
-
-
+# OS
 .DS_Store
+
+# Env files
+.env
+
+# Node
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Vite build
+frontend/dist
+
+# Logs
+*.log
